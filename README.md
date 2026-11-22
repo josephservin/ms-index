@@ -3,7 +3,6 @@
 This repository provides the reference Python implementation for computing exact Merrifield–Simmons indices $\sigma(G)$ (number of independent vertex sets) for regular hexagonal chains ($m = 6$), reproducing **Table 1** of the paper:
 
 > **"Independent sets on $n$-polygonal regular arrays"**  
-> *MATCH Communications in Mathematical and in Computer Chemistry*
 
 The implementation distinguishes between:
 - **Zig-zag phenacenes** ($Z_n$, edge distance $r = 1$, alternating orientation)
