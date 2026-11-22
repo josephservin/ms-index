@@ -97,16 +97,6 @@ The test suite validates:
 
 ---
 
-## Citation & References
-
-```bibtex
-@article{HernandezServin2026,
-  author  = {Hern{\'a}ndez-Serv{\'\i}n, J. A. and collaborators},
-  title   = {Independent sets on $n$-polygonal regular arrays},
-  journal = {MATCH Commun. Math. Comput. Chem.},
-  year    = {2026}
-}
-```
 
 - **Gutman, I.** (1993). *Independent vertex sets in phenylene-like molecules*. J. Serb. Chem. Soc., 58, 745–750.
 - **Zhang, L.** (1998). *Extremal hexagonal chains with respect to the Merrifield–Simmons index*. J. Math. Chem., 24, 219–225.
